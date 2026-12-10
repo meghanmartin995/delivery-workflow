@@ -36,6 +36,7 @@ skills:
 
 ## 5. Manejo de Errores y Excepciones
 
+- **Si el encargo trae `Spec: pendiente`:** Es TASK-01, lanzada mientras `concept-developer` escribe la spec. No leas la issue: `## Tasks` aún no existe. Ejecuta la suite, el linter, el formateador y las fronteras con el comando de `docs/COMMANDS.md` o del manifiesto, sin escribir tests, y reporta el resultado como estado de partida. No cambies ficheros del proyecto.
 - **Si la ronda no tiene task de `code-developer`:** Por ejemplo, solo cambió documentación. Vuelve a ejecutar la suite y las comprobaciones, sin añadir tests. Escribe tests solo si una task tuya sin marcar lo pide.
 - **Si la task no cambia código:** Ejecuta la suite que ya haya: sin cambio de código no hace falta añadir tests.
 - **Si no hay tests y el plan no pide ninguno:** El veredicto lo dice. Una suite se crea solo si el plan la pide, y con el framework que propone el plan.
